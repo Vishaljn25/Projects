@@ -1,2 +1,2 @@
 # Projects
-Few project i have done over some time
+Few projects i have done over some time
